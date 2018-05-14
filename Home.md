@@ -1,6 +1,3 @@
-Welcome to the NiuTrans.SMT wiki!
-
----
 # 使用说明
 
 ## 使用自己的数据-Linux(目前仅支持中英/英中翻译任务)
